@@ -2,8 +2,8 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 159 (133 official, 8 first-party TravelKit, 18 community)
-- **Direct Booking Capability:** 24 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
+- **Total Published Travel MCP Servers:** 166 (140 official, 8 first-party TravelKit, 18 community)
+- **Direct Booking Capability:** 25 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **13 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
 ## First-Party TravelKit.dev Suite (Zero API Key)
@@ -19,12 +19,15 @@
 
 ## Official Travel MCP Servers (By Vertical)
 
-### Tours, Activities & Experiences (12)
+### Tours, Activities & Experiences (16)
 
 - **[AllTrails MCP Server](https://travelkit.dev/mcp/alltrails-mcp)** (Official · Verified Read-Only) `https://www.alltrails.com/mcp` — Official AllTrails MCP server to find hiking, running and biking trails, read trail details and get trailhead forecasts.
 - **[Bilet&More MCP Server](https://travelkit.dev/mcp/biletandmore-mcp)** (Official · Checkout Handoff) `https://mcp.biletandmore.com/claude/mcp` — Official keyless remote MCP server for tours, activities and tickets (Türkiye & global): search, live availability, exact quotes, reviews and booking handoff.
 - **[Bókun MCP Server](https://travelkit.dev/mcp/bokun-mcp)** (Official · Direct Booking) — Official Bókun MCP server giving tour and activity operators AI access to products, pricing, availability and bookings.
 - **[Civitatis MCP Connector](https://travelkit.dev/mcp/civitatis-mcp)** (Official · State Mutation) `https://civitatis-claude-app.civitatis.com/mcp` — Official Civitatis MCP server to search tours and activities, check availability, plan itineraries and create a cart link.
+- **[CruiseHops MCP Server](https://travelkit.dev/mcp/cruisehops-mcp)** (Official · Checkout Handoff) `https://cruisehops.com/mcp` — Official keyless 12-tool cruise MCP server across 14 major lines with cabin price history, interactive comparison widgets and Viator port excursions.
+- **[Cruisello MCP Server](https://travelkit.dev/mcp/cruisello-mcp)** (Official · Checkout Handoff) `https://cruisello.com/mcp` — Official keyless 13-tool cruise MCP server across 33,000+ sailings & 22 lines: fare history, deals, back-to-back cruises, port guides and entry rules.
+- **[Gangwaze Cruise Tools MCP Server](https://travelkit.dev/mcp/gangwaze-mcp)** (Official · Checkout Handoff) `https://gangwaze.com/api/mcp` — Official keyless 17-tool cruise MCP server: sailing search, price history & drops, cabin details, deck plans, live ship positions, port guides and excursions.
 - **[GetYourGuide MCP Apps server](https://travelkit.dev/mcp/getyourguide-mcp)** (Official · Unknown) `https://widget.getyourguide.com/apis/mcp-apps` — Hosted MCP Apps server from GetYourGuide with one tool, search_activities, and an interactive results widget.
 - **[GuruWalk affiliates MCP server](https://travelkit.dev/mcp/guruwalk-affiliates-mcp)** (Official · Checkout Handoff) `https://back.guruwalk.com/mcp/affiliates` — GuruWalk MCP server for affiliate programme members: free-tour search and availability with affiliate-tagged links.
 - **[GuruWalk MCP server](https://travelkit.dev/mcp/guruwalk-mcp)** (Official · Verified Read-Only) `https://back.guruwalk.com/mcp` — Public, read-only GuruWalk MCP server to search walking tours and activities, check availability and details.
@@ -32,6 +35,7 @@
 - **[TicketLens Experiences MCP](https://travelkit.dev/mcp/ticketlens-experiences-mcp)** (Official · Checkout Handoff) `https://mcp.ticketlens.com/` — Official keyless hosted MCP server for searching global tours, activities, attraction tickets and live availability.
 - **[Ticketmaster Partner MCP](https://travelkit.dev/mcp/ticketmaster-mcp)** (Official · Declared Non-Booking) — Official Ticketmaster connector for ChatGPT and Claude that searches live events and ticket prices, then links to checkout.
 - **[TourRadar MCP Server](https://travelkit.dev/mcp/tourradar-mcp)** (Official · State Mutation) `https://ai.tourradar.com/mcp/v2/main` — Official hosted TourRadar MCP server for multi-day organized tour discovery, live pricing and booking handoff.
+- **[Track Cruises MCP Server](https://travelkit.dev/mcp/track-cruises-mcp)** (Official · Verified Read-Only) `https://www.track.cruises/mcp` — Official keyless 7-tool cruise pricing MCP server across 13 cruise lines & 13 country markets: multi-market fare comparison, price drops and cabin history.
 - **[Viator MCP](https://travelkit.dev/mcp/viator-mcp)** (Official · Unknown) `https://exp-app-mcp.prod.ep.viator.com/mcp` — Hosted MCP server from Viator with tools to search experiences and fetch experience details.
 
 ### Car Rental & Ground Fleet (9)
@@ -56,7 +60,7 @@
 - **[Tripomatic Trip Planner MCP](https://travelkit.dev/mcp/tripomatic-mcp)** (Official · State Mutation) `https://mcp.tripomatic.com/mcp` — Official hosted Tripomatic MCP server to search places, build day-by-day itineraries and edit a user's trips.
 - **[Tripsy MCP Server](https://travelkit.dev/mcp/tripsy-mcp)** (Official · State Mutation) `https://mcp.tripsy.app` — Official Tripsy MCP server for reading and editing a user's trips, itineraries, stays, transport, expenses and documents.
 
-### Flights & Aviation (26)
+### Flights & Aviation (27)
 
 - **[AirLabs Flight Data MCP](https://travelkit.dev/mcp/airlabs-mcp)** (Official · Declared Non-Booking) — Official local Node.js MCP server from AirLabs for live flight tracking, airline schedules and airport lookups.
 - **[Airportia Flight Tracker](https://travelkit.dev/mcp/airportia-mcp)** (Official · Declared Non-Booking) `https://www.airportia.com/mcp` — Free, read-only, no-auth Airportia MCP server for flight status, airport departures and arrivals, routes and airlines.
@@ -84,9 +88,11 @@
 - **[Turkish Airlines MCP Server](https://travelkit.dev/mcp/turkish-airlines-mcp)** (Official · Verified Read-Only) `https://mcp.turkishtechlab.com/mcp` — Official Turkish Airlines remote MCP server (by Turkish Technology Digital Lab) for flight search, live flight status, PNR/baggage lookup and Miles&Smiles.
 - **[VariFlight Aviation MCP](https://travelkit.dev/mcp/variflight-mcp)** (Official · Unknown) `https://ai.variflight.com/servers/aviation/mcp` — Official VariFlight MCP server for flight status, transfers, comfort index, aircraft position, airport weather and fares.
 - **[Wego MCP server](https://travelkit.dev/mcp/wego-mcp)** (Official · Declared Non-Booking) `https://mcp.wego.com/public-app/v1/mcp` — Public Wego MCP server for flight and hotel search, timetables, places, public holidays and visa-free destinations.
+- **[WhatFliesWhere MCP Server](https://travelkit.dev/mcp/whatflieswhere-mcp)** (Official · State Mutation) `https://mcp.whatflieswhere.com/mcp` — Official keyless remote MCP server for global nonstop flight routes, operating airlines, aircraft, airport destinations and upcoming route launches or endings.
 
-### Rail & Mobility (13)
+### Rail & Mobility (14)
 
+- **[4 Seasons Transfer MCP Server](https://travelkit.dev/mcp/4seasonstransfer-mcp)** (Official · Direct Booking) `https://api.4seasonstransfer.com/api/mcp` — Official keyless Türkiye private airport transfer MCP server with live fixed-price quotes plus direct booking, modification and cancellation.
 - **[All Aboard MCP](https://travelkit.dev/mcp/all-aboard-mcp)** (Official · Direct Booking) `https://mcp.allaboard.eu/mcp` — Official All Aboard MCP server to read the docs and GraphQL schema and to search, book and manage European train tickets.
 - **[alltimetables European public transport MCP](https://travelkit.dev/mcp/alltimetables-mcp)** (Official · Unknown) `https://alltimetables.com/mcp` — Official alltimetables MCP server for journey planning and departure boards by train, bus, tram, metro, coach and ferry across Europe.
 - **[Entur Journey Planner MCP](https://travelkit.dev/mcp/entur-journey-planner-mcp)** (Official · Declared Non-Booking) `https://api.entur.io/journey-planner-mcp/v1/mcp` — Official keyless Entur MCP server for Norwegian public transport routing, live departures and real-time disruptions.
@@ -101,7 +107,7 @@
 - **[Transferise Airport Transfer MCP Server](https://travelkit.dev/mcp/transferise-mcp)** (Official · Direct Booking) `https://transferise.com/mcp` — Official keyless Streamable HTTP MCP server for private airport transfers (Türkiye & global): location search, live fixed quotes and direct booking.
 - **[Virail Multi-Modal Travel MCP Server](https://travelkit.dev/mcp/virail-mcp)** (Official · Checkout Handoff) `https://virail.ai/mcp` — Official keyless hosted MCP server for live trains, buses, flights, ferries, carpools, Italian rail delays and accommodation links.
 
-### Hotels, Lodging & PMS (22)
+### Hotels, Lodging & PMS (23)
 
 - **[Accor (ALL) MCP Connector](https://travelkit.dev/mcp/accor-all-mcp)** (Official · Declared Non-Booking) — Official native hotel search MCP connector from Accor (ALL – Accor Live Limitless) for AI assistants such as Claude and ChatGPT.
 - **[Apaleo MCP server](https://travelkit.dev/mcp/apaleo-mcp)** (Official · Unknown) `https://mcp.apaleo.com/mcp` — Hosted Apaleo MCP server exposing the Apaleo PMS API to AI assistants, with OAuth 2.0 and role-based access.
@@ -112,6 +118,7 @@
 - **[Etstur Hotel Search MCP](https://travelkit.dev/mcp/etstur-mcp)** (Official · Verified Read-Only) `https://mcp.etstur.com/mcp` — Official keyless, read-only Etstur MCP server for searching hotels, resolving hotel names, filtering facilities and comparing verified hotel details.
 - **[Expedia Travel Recommendations MCP Server](https://travelkit.dev/mcp/expedia-group-travel-recommendations-mcp)** (Official · Unknown) — MCP server from Expedia Group's GitHub org exposing Expedia travel recommendations for hotels, flights, activities and cars.
 - **[Gondola Travel & Loyalty MCP](https://travelkit.dev/mcp/gondola-mcp)** (Official · Book + Pay) `https://mcp.gondola.ai/mcp` — Official hosted Gondola MCP server comparing cash prices and points redemptions across hotels, flights and cars.
+- **[Gotatil Villa Rental MCP Server](https://travelkit.dev/mcp/gotatil-mcp)** (Official · Checkout Handoff) `https://www.gotatil.com/mcp` — Official keyless read-only MCP server for Turkish holiday villas (Kalkan, Kaş, Fethiye, Bodrum, Sapanca): search, TRY pricing and pre-filled booking links.
 - **[Guesty MCP Server (Beta)](https://travelkit.dev/mcp/guesty-mcp)** (Official · Declared Non-Booking) `https://mcp.guesty.com/v1` — Official read-only beta MCP server for Guesty short-term rental PMS listings, reservations and property operations.
 - **[Hospitable MCP Server](https://travelkit.dev/mcp/hospitable-mcp)** (Official · Unknown) `https://mcp.hospitable.com/mcp` — Official short-term rental PMS MCP server exposing 50+ tools for properties, calendars, pricing and guest messaging.
 - **[Lodgify PMS MCP Server](https://travelkit.dev/mcp/lodgify-mcp)** (Official · Declared Non-Booking) — Official read-only Lodgify MCP integration for vacation rental hosts to query bookings, rates, availability and messages.
